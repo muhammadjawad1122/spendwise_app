@@ -1,0 +1,18 @@
+BACKEND CHANGES FOR THE FLUTTER APP (the web app keeps working unchanged)
+
+1. controllers/auth.controller.js
+   - register and login now ALSO return `token` in the JSON body
+     (data: { user, token }). The cookie is still set for the web app.
+   - email is trimmed and lowercased on register/login.
+2. app.js
+   - CORS accepts http://localhost:<any port> outside production, or when
+     ALLOW_LOCALHOST=true (Flutter web uses a random port).
+3. middlewares/errorHandler.js
+   - Mongoose validation / bad id / duplicate key / invalid JSON errors now
+     return clear 400/409 messages instead of 500.
+4. controllers/transaction.controller.js
+   - GET /api/transactions accepts optional ?search= (matches note or
+     category name).
+5. controllers/user.controller.js + routes/user.routes.js
+   - PATCH /api/users/me accepts { name } and/or { currency }.
+   - NEW PATCH /api/users/me/password { currentPassword, newPassword }.

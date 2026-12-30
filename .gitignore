@@ -1,0 +1,7 @@
+﻿spendwise/.dart_tool/
+spendwise/build/
+spendwise/.flutter-plugins*
+spendwise_app_backend/node_modules/
+spendwise_app_backend/.env
+.DS_Store
+Thumbs.db
