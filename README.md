@@ -39,8 +39,3 @@ cd D:\Projects\spendwise
 flutter pub get
 flutter run -d chrome
 ```
-
-## Git Notes
-
-* Keep secrets and build artifacts out of Git via `.gitignore` at the root and in `spendwise_app_backend/.gitignore`.
-* After adding `README.md`, stage and commit from `D:\Projects` before pushing to `origin main`.
